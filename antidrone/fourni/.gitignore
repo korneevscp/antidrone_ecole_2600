@@ -1,0 +1,13 @@
+# Binaires construits par make
+antidrone
+antidrone_rapide
+antidrone_compte
+test_arene
+gen_sdr
+verif
+*.o
+# Enregistrements et images : jamais dans le dépôt
+*.sdr
+*.cu8
+*.wav
+*.ppm
